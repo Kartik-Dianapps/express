@@ -1,0 +1,21 @@
+[{
+    "name":"Kartik",
+    "address":"Jaipur",
+    "age":21
+},
+{
+    "name":"John",
+    "address":"Australia",
+    "age":26
+},
+{
+    "name":"Alice",
+    "address":"Italy",
+    "age":28
+},
+{
+    "name":"Wilson",
+    "address":"France",
+    "age":20
+}
+]
